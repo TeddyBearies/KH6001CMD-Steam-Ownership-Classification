@@ -1,7 +1,9 @@
 # Steam Ownership Band Classification — Milestone 3 Submission
 
 **Student ID and random seed:** `2400144`  
-**Module:** `KH6001CMD / KH6006CEM`
+**Module:** `KH6001CMD / KH6006CEM`  
+**GitHub Repository URL:** https://github.com/TeddyBearies/KH6001CMD-Steam-Ownership-Classification  
+**Selected Dataset URL (Kaggle):** https://www.kaggle.com/datasets/nikdavis/steam-store-games
 
 This folder contains the final cumulative coursework submission through **Milestone 3**, covering all six CRISP-DM phases (`Phase 1: Business understanding` through `Phase 6: Deployment`) in one sequential pass.
 
